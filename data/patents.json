@@ -158,20 +158,23 @@
       "filed_date": "2025-07-21",
       "patent_no": "10-3010467",
       "granted_date": "2026-08-24"
-    }
-  ],
-  "application": [
+    },
     {
-      "idx": 1,
+      "idx": 16,
       "title": "Systems and methods for diverse image inpainting",
       "title_en": "Systems and methods for diverse image inpainting",
       "country": "US",
       "application_no": "18/625,052",
       "publication_no": "US20240338802A1",
-      "published_date": "2024-10-10"
-    },
+      "published_date": "2024-10-10",
+      "patent_no": "12,784,157 B2",
+      "filed_date": "2024-04-02",
+      "granted_date": "2026-11-03"
+    }
+  ],
+  "application": [
     {
-      "idx": 2,
+      "idx": 1,
       "title": "사용자 주차이력 기반의 주차공간추천방법 및 시스템",
       "title_en": "Method and System for Recommending Parking Space Based on User Parking History",
       "country": "KR",
